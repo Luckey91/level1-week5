@@ -1,0 +1,33 @@
+body {
+    background-color: skyblue;
+}
+
+img {
+    border: 5px dashed #1c48a0;
+    border-radius: 10px;
+}
+
+p {
+    font-family: "New Century Schoolbook", "TeX Gyre Schola", sans-serif;
+    font-size: 16px;
+}
+
+ul {
+    font-family: "Courier New", "Times New Roman";
+    font-weight: bold;
+    font-size: 16px
+}
+
+.jordan {
+    border-style: groove;
+    border-color: #1e2699;
+    border-radius: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
